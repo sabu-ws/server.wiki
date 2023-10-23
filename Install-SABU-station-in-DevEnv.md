@@ -32,4 +32,4 @@ For the first logon:
 
 | Username | Admin |
 | --- | --- |
-| **Password** | <the generated password> |
+| **Password** | \<the generated password\> |

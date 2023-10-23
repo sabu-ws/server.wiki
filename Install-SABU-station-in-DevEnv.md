@@ -24,7 +24,7 @@ python3 server.py
 
 Once you start the server for the first time the admin password will be show :
 
-![](file:///C:/Users/quent/AppData/Roaming/marktext/images/2023-10-23-22-27-44-image.png?msec=1698092868467)
+![2023-10-23-22-27-44-image](https://github.com/sabu-ws/server/assets/56634165/ffa2c1d3-558c-4596-8443-1c539db51038)
 
 DON'T FORGERT THIS ADMIN PASSWORD, IT CAN BE RECOVER.
 

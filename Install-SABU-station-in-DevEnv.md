@@ -17,7 +17,7 @@ Follow the instructions for windows:
 git clone https://www.github.com/SABU-WS/server
 cd server
 python3 -m venv venv
-source ./venv/Script/activate
+source ./venv/bin/activate
 pip3 install -r requirements.txt
 python3 server.py
 ```
